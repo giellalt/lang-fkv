@@ -1004,43 +1004,43 @@ LEXICON kump_kielto
 
 
 LEXICON sgus_kvant
-+Nom:see       K ;
-+Nom:ea       K ;
-+Nom:ia       K ;
-+Gen:heen    K ;
-+Gen:ean    K ;
-+Gen:ian    K ;
-+Ill:heesseen  K ;
-+Ill:ehaan  K ;
-+Ill:ihaan  K ;
-+Par:heeta   K ;
-+Par:eaa   K ;
-+Par:iaa   K ;
-+Ess:heena    K ;
-+Ess:eanna    K ;
-+Ess:ianna    K ;
-+Tra:heeksi   K ;
-+Tra:eaksi   K ;
-+Tra:iaksi   K ;
-+Ine:heessa   K ;
-+Ine:eassa   K ;
-+Ine:iassa   K ;
-+Ela:heesta   K ;
-+Ela:easta   K ;
-+Ela:iasta   K ;
-+All:heele    K ;
-+All:ealle    K ;
-+All:ialle    K ;
-+Ade:heela    K ;
-+Ade:ealla    K ;
-+Ade:ialla    K ;
-+Abl:heelta   K ;
-+Abl:ealta   K ;
-+Abl:ialta   K ;
++Nom+Dial/Por:see       K ;
++Nom+Dial/Jok:ea       K ;
++Nom+Dial/Var:ia       K ;
++Gen+Dial/Por:heen    K ;
++Gen+Dial/Jok:ean    K ;
++Gen+Dial/Var:ian    K ;
++Ill+Dial/Por:heesseen  K ;
++Ill+Dial/Jok:ehaan  K ;
++Ill+Dial/Var:ihaan  K ;
++Par+Dial/Por:heeta   K ;
++Par+Dial/Jok:eaa   K ;
++Par+Dial/Var:iaa   K ;
++Ess+Dial/Por:heena    K ;
++Ess+Dial/Jok:eanna    K ;
++Ess+Dial/Var:ianna    K ;
++Tra+Dial/Por:heeksi   K ;
++Tra+Dial/Jok:eaksi   K ;
++Tra+Dial/Var:iaksi   K ;
++Ine+Dial/Por:heessa   K ;
++Ine+Dial/Jok:eassa   K ;
++Ine+Dial/Var:iassa   K ;
++Ela+Dial/Por:heesta   K ;
++Ela+Dial/Jok:easta   K ;
++Ela+Dial/Var:iasta   K ;
++All+Dial/Por:heele    K ;
++All+Dial/Jok:ealle    K ;
++All+Dial/Var:ialle    K ;
++Ade+Dial/Por:heela    K ;
++Ade+Dial/Jok:ealla    K ;
++Ade+Dial/Var:ialla    K ;
++Abl+Dial/Por:heelta   K ;
++Abl+Dial/Jok:ealta   K ;
++Abl+Dial/Var:ialta   K ;
 
 
 LEXICON plushe_kvant
-+Nom:eet       K ;
++Nom+Dial/Por:et       K ;
 +Gen:itten    K ;
 +Ill:issiin  K ;
 +Par:ita   K ;
@@ -1054,8 +1054,8 @@ LEXICON plushe_kvant
 
 
 LEXICON plus_kvant
-+Nom:eat    K ;
-+Nom:iat    K ;
++Nom+Dial/Jok:eat    K ;
++Nom+Dial/Var:iat    K ;
 
 
 LEXICON paljo_kvant
