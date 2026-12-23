@@ -20,6 +20,25 @@ export default function fkvGramRelease(entry: StringEntry): Command {
 }
 
 /**
+ * The same with all the rules, the ones not released yet too. The tests in
+ * tests/ run this one.
+ */
+export function fkvGram(entry: StringEntry): Command {
+  let x = hfst.tokenize("tokenize", entry, { model_path: "tokeniser-gramcheck-gt-desc.pmhfst" });
+  x = divvun.blanktag("whitespace", x, { model_path: "analyser-gt-whitespace.hfst" });
+  x = cg3.vislcg3("mwe-dis", x, { model_path: "mwe-dis.bin" });
+  x = cg3.mwesplit("mwesplit", x);
+  x = divvun.cgspell("speller", x, {
+    acc_model_path: "acceptor.default.hfst",
+    err_model_path: "errmodel.default.dhfst",
+  });
+  x = cg3.vislcg3("disamb", x, { model_path: "disambiguator.bin" });
+  x = cg3.vislcg3("spell-sugg-filtering", x, { model_path: "spellchecker.bin" });
+  x = cg3.vislcg3("gramcheck", x, { model_path: "grammarchecker.bin" });
+  return divvun.suggest("suggestions", x, { model_path: "generator-gramcheck-gt-norm.hfstol" });
+}
+
+/**
  * The speller on its own: each word of the text, whether it is correct, and
  * suggestions for it. If tools/spellcheckers/config.json exists, import it
  * and give it here as `config`, as lang-sme does, or its settings are lost.
