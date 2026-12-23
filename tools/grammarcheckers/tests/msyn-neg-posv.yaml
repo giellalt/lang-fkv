@@ -1,6 +1,6 @@
 Config:
   Spec: ../pipespec.xml
-  Variant: fkvgram-dev
+  Variants: [fkvgram-dev]
   
 Tests:
   - "Mies ei {tullee}£{tule}."
